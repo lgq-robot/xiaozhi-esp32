@@ -1,0 +1,19 @@
+{
+    "manufacturer": "waveshare",
+    "type": "esp32-p4-wifi6-dev-kit",
+    "target": "esp32p4",
+    "builds": [
+        {
+            "name": "esp32-p4-wifi6-dev-kit",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_WAVESHARE_ESP32_P4_WIFI6_DEV_KIT=y",
+                "CONFIG_OTA_URL=\"http://192.168.3.35:8003/xiaozhi/ota/\"",
+                "CONFIG_SLAVE_IDF_TARGET_ESP32C6=y",
+                "CONFIG_ESP_HOSTED_SDIO_HOST_INTERFACE=y",
+                "CONFIG_ESP_HOSTED_SDIO_4_BIT_BUS=y",
+                "CONFIG_WAKE_WORD_DISABLED=y",
+                "CONFIG_ESP32P4_REV_MIN_300=y"
+            ]
+        }
+    ]
+}

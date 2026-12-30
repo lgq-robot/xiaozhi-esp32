@@ -1,0 +1,20 @@
+{
+  "language_mode": "bilingual",
+  "min_pcm_peak": 250,
+  "sensitivity_offset": 0.0,
+  "cross_head_alpha": 0.30,
+  "enable_fuzzy": true,
+  "keywords": [
+    {
+      "text": "Hello Jarvis",
+      "tokens": [421, 408, 426, 430, 424, 406, 433, 440, 422, 434],
+      "threshold": -2.65
+    },
+    {
+      "text": "你好，贾维斯",
+      "tokens": [216, 115, 131, 336, 305],
+      "alt_tokens": [[170], [], [], [], [295]],
+      "threshold": -3.15
+    }
+  ]
+}
